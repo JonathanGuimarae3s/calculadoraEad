@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Média EaD</string>
+    <string name="calc">Calcular</string>
+    <string name="a11_hint">Trabalho 1</string>
+    <string name="a12_hint">Trabalho 2</string>
+    <string name="a2_hint">Nota A2 (0 a 10)</string>
+    <string name="a3_hint">Nota A3 (0 a 10)</string>
+</resources>

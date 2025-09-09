@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="md_theme_primary">#6750A4</color>
+    <color name="md_theme_onPrimary">#FFFFFF</color>
+        <color name="successContainer">#1E7D36</color>
+        <color name="successOnContainer">#FFFFFF</color>
+
+        <color name="errorContainer">#B3261E</color>
+        <color name="errorOnContainer">#FFFFFF</color>
+
+        <color name="neutralStroke">#40FFFFFF</color>
+</resources>
